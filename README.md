@@ -1,3 +1,5 @@
+> **Console Omok / Gomoku (C++)**: arrow keys to move, space to place, with the double-three rule.
+
 
 > C++로 구현하여 만든 콘솔 기반 오목 게임입니다. <br>
 > 대학교 과제를 통해 2학년 1학기에 처음 게임을 만들게 되었으며, 과제 요구사항에서 더욱 기능을 추가하여 방향키로 오목을 둘 위치를 정하고, 스페이스바를 이용하여 오목을 둡니다. <br>
